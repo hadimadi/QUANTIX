@@ -413,7 +413,7 @@ position: relative;
 
 .back{
     position: absolute;
-    background-color: #948194;
+    background-color: #f4d9d9;
     transform: rotateY(180deg);
     transition: 0.8s;
     text-align: left;
